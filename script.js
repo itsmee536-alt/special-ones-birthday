@@ -86,13 +86,13 @@ function setRecipientName() {
         `Happy Birthday ${INTRO_NAME} ❤️`;
 
 
-    
+    const introName =
         document.getElementById(
             "introName"
         ).textContent =
             INTRO_NAME;
 
-
+    const finalName =
         document.getElementById(
             "finalName"
         ).textContent =
